@@ -11,3 +11,4 @@
 - `2025-07-07 15:30:36 +0530` — clean up project links
 - `2025-07-07 16:01:21 +0530` — update notes
 - `2025-07-07 16:58:31 +0530` — fix off-by-one bug
+- `2025-07-07 18:21:02 +0530` — update architecture summary notes
