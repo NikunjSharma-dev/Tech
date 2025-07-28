@@ -18,3 +18,4 @@
 - `2025-07-28 15:03:14 +0530` — polish documentation notes
 - `2025-07-28 15:10:20 +0530` — add benchmark notes
 - `2025-07-28 15:55:23 +0530` — tighten validation checks
+- `2025-07-28 16:59:53 +0530` — refactor helper logic
