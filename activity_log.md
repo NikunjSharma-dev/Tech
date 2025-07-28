@@ -16,3 +16,4 @@
 - `2025-07-16 18:05:31 +0530` — simplify config handling
 - `2025-07-28 13:54:41 +0530` — improve error messages
 - `2025-07-28 15:03:14 +0530` — polish documentation notes
+- `2025-07-28 15:10:20 +0530` — add benchmark notes
