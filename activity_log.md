@@ -20,3 +20,4 @@
 - `2025-07-28 15:55:23 +0530` — tighten validation checks
 - `2025-07-28 16:59:53 +0530` — refactor helper logic
 - `2025-07-28 17:26:39 +0530` — misc updates
+- `2025-07-28 17:59:25 +0530` — improve error messages
