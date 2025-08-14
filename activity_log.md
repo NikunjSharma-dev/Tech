@@ -23,3 +23,4 @@
 - `2025-07-28 17:59:25 +0530` — improve error messages
 - `2025-08-03 18:09:50 +0530` — polish documentation notes
 - `2025-08-06 16:35:41 +0530` — clean up formatting
+- `2025-08-14 17:35:32 +0530` — update notes
