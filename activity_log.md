@@ -30,3 +30,4 @@
 - `2025-08-29 12:41:43 +0530` — clean up formatting
 - `2025-08-29 13:36:02 +0530` — polish documentation notes
 - `2025-08-29 14:22:25 +0530` — improve error messages
+- `2025-08-29 14:35:44 +0530` — update todo checklist
