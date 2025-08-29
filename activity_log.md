@@ -27,3 +27,4 @@
 - `2025-08-18 12:33:55 +0530` — add benchmark notes
 - `2025-08-28 14:55:12 +0530` — minor cleanup
 - `2025-08-28 15:20:29 +0530` — update architecture summary notes
+- `2025-08-29 12:41:43 +0530` — clean up formatting
