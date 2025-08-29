@@ -29,3 +29,4 @@
 - `2025-08-28 15:20:29 +0530` — update architecture summary notes
 - `2025-08-29 12:41:43 +0530` — clean up formatting
 - `2025-08-29 13:36:02 +0530` — polish documentation notes
+- `2025-08-29 14:22:25 +0530` — improve error messages
