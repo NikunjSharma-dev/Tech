@@ -43,3 +43,4 @@
 - `2025-09-03 16:28:35 +0530` — tighten validation checks
 - `2025-09-03 17:35:31 +0530` — clean up project links
 - `2025-09-03 18:51:24 +0530` — update todo checklist
+- `2025-09-03 19:36:30 +0530` — update architecture summary notes
