@@ -36,3 +36,4 @@
 - `2025-08-29 17:19:59 +0530` — adjust logging output
 - `2025-08-29 18:17:11 +0530` — fix edge case
 - `2025-09-03 11:06:10 +0530` — refactor helper logic
+- `2025-09-03 12:53:51 +0530` — fix off-by-one bug
