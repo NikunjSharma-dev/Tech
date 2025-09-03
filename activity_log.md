@@ -40,3 +40,4 @@
 - `2025-09-03 13:49:00 +0530` — clean up project links
 - `2025-09-03 15:16:46 +0530` — fix off-by-one bug
 - `2025-09-03 16:18:40 +0530` — update architecture summary notes
+- `2025-09-03 16:28:35 +0530` — tighten validation checks
