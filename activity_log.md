@@ -47,3 +47,4 @@
 - `2025-09-03 19:41:06 +0530` — minor cleanup
 - `2025-09-09 16:27:14 +0530` — add benchmark notes
 - `2025-09-09 17:56:04 +0530` — misc updates
+- `2025-09-09 18:34:09 +0530` — update architecture summary notes
