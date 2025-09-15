@@ -56,3 +56,4 @@
 - `2025-09-09 23:15:59 +0530` — update notes
 - `2025-09-13 11:20:41 +0530` — clean up project links
 - `2025-09-13 11:43:19 +0530` — adjust logging output
+- `2025-09-15 17:25:05 +0530` — simplify config handling
