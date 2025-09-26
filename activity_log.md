@@ -66,3 +66,4 @@
 - `2025-09-18 20:44:51 +0530` — clean up formatting
 - `2025-09-23 21:39:32 +0530` — improve error messages
 - `2025-09-26 14:37:30 +0530` — refactor helper logic
+- `2025-09-26 14:54:05 +0530` — reorganize module structure
