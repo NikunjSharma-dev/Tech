@@ -71,3 +71,4 @@
 - `2025-09-26 15:21:28 +0530` — adjust logging output
 - `2025-09-26 16:06:45 +0530` — reorganize module structure
 - `2025-09-26 19:44:34 +0530` — clean up formatting
+- `2025-09-29 09:41:35 +0530` — simplify config handling
