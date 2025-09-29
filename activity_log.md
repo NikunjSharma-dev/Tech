@@ -73,3 +73,4 @@
 - `2025-09-26 19:44:34 +0530` — clean up formatting
 - `2025-09-29 09:41:35 +0530` — simplify config handling
 - `2025-09-29 11:08:13 +0530` — update architecture summary notes
+- `2025-09-29 12:33:07 +0530` — update notes
