@@ -76,3 +76,4 @@
 - `2025-09-29 12:33:07 +0530` — update notes
 - `2025-09-29 12:39:32 +0530` — update todo checklist
 - `2025-09-29 13:59:24 +0530` — fix edge case
+- `2025-10-06 16:36:18 +0530` — tighten validation checks
