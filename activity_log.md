@@ -83,3 +83,4 @@
 - `2025-10-07 10:18:50 +0530` — tighten validation checks
 - `2025-10-07 10:53:17 +0530` — adjust logging output
 - `2025-10-07 11:13:22 +0530` — clean up project links
+- `2025-10-07 12:21:03 +0530` — update notes
