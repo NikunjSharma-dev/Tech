@@ -86,3 +86,4 @@
 - `2025-10-07 12:21:03 +0530` — update notes
 - `2025-10-07 12:42:19 +0530` — add benchmark notes
 - `2025-10-07 13:34:42 +0530` — update todo checklist
+- `2025-10-07 14:09:07 +0530` — fix off-by-one bug
