@@ -80,3 +80,4 @@
 - `2025-10-06 18:05:32 +0530` — clean up formatting
 - `2025-10-06 18:52:12 +0530` — reorganize module structure
 - `2025-10-06 19:28:46 +0530` — clean up formatting
+- `2025-10-07 10:18:50 +0530` — tighten validation checks
