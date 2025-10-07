@@ -84,3 +84,4 @@
 - `2025-10-07 10:53:17 +0530` — adjust logging output
 - `2025-10-07 11:13:22 +0530` — clean up project links
 - `2025-10-07 12:21:03 +0530` — update notes
+- `2025-10-07 12:42:19 +0530` — add benchmark notes
