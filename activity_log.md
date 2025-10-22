@@ -96,3 +96,4 @@
 - `2025-10-22 16:40:29 +0530` — update architecture summary notes
 - `2025-10-22 17:35:31 +0530` — refactor helper logic
 - `2025-10-22 18:11:55 +0530` — update architecture summary notes
+- `2025-10-22 18:38:33 +0530` — tighten validation checks
