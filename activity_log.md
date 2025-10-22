@@ -91,3 +91,4 @@
 - `2025-10-07 16:11:05 +0530` — fix off-by-one bug
 - `2025-10-07 17:04:56 +0530` — reorganize module structure
 - `2025-10-07 18:24:05 +0530` — polish documentation notes
+- `2025-10-22 14:58:26 +0530` — reorganize module structure
